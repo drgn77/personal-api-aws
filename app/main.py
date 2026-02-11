@@ -1,5 +1,4 @@
 import psutil
-import os
 from fastapi import FastAPI
 from datetime import datetime, timezone
 
